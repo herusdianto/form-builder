@@ -907,6 +907,23 @@ input.invalid {
   }
 }
 
+/* ---------- GitHub link ---------- */
+.github-link {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--muted);
+}
+
+.github-link:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
 /* ---------- Theme & language switchers ---------- */
 .switcher {
   display: flex;

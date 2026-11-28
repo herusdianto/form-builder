@@ -18,6 +18,7 @@ const en = {
   'theme.dark': 'Dark',
   'theme.system': 'System',
   'lang.label': 'Language',
+  'top.github': 'View source on GitHub',
 
   'template.Contact Form': 'Contact Form',
   'template.Registration': 'Registration',
@@ -122,6 +123,7 @@ const id: Dict = {
   'theme.dark': 'Gelap',
   'theme.system': 'Sistem',
   'lang.label': 'Bahasa',
+  'top.github': 'Lihat kode di GitHub',
 
   'template.Contact Form': 'Form Kontak',
   'template.Registration': 'Pendaftaran',
